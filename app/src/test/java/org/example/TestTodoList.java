@@ -69,7 +69,6 @@ public class TestTodoList {
 
         assertEquals("", list.all());
     }
-
     @Test
     public void testAddEmptyTaskDoesNothing() {
         TodoList list = new TodoList();

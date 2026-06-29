@@ -67,10 +67,8 @@ public class TodoList {
                 result = result + (i + 1) + ". [ ] " + task.getDescription() + "\n";
             }
         }
-
         return result;
     }
-
     public void clear() {
         tasks.clear();
     }

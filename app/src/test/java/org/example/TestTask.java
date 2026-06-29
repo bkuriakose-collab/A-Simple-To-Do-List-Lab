@@ -18,7 +18,6 @@ import static org.junit.jupiter.api.Assertions.*;
 
             assertFalse(task.isComplete());
         }
-
         @Test
         public void testTaskCanBeMarkedComplete() {
             Task task = new Task("Do homework");

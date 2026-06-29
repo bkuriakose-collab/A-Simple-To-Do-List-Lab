@@ -12,7 +12,6 @@ package org.example;
         public String getDescription() {
             return description;
         }
-
         public boolean isComplete() {
             return complete;
         }

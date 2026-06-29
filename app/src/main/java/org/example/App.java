@@ -71,7 +71,6 @@ public class App {
                 System.out.println("Invalid option. Please try again.");
             }
         }
-
         System.out.println("Thank you for using the To-Do List Program. Goodbye!");
 
         input.close();
